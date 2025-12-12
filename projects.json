@@ -1,0 +1,5 @@
+[
+  {"title":"Python GenAI","desc":"Generative AI workflows with Python and LLMs","tags":["Python","GenAI"]},
+  {"title":"Data Analysis","desc":"SQL + Power BI dashboards and ETL pipelines","tags":["SQL","PowerBI"]},
+  {"title":"ML Models","desc":"Model training, evaluation and deployment","tags":["ML","Python"]}
+]
